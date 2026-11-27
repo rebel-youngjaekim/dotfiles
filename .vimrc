@@ -8,7 +8,7 @@ set encoding=UTF-8
 
 " indent
 set tabstop=4 softtabstop=4 shiftwidth=4
-set autoindent smartindent smarttab expandtab
+set autoindent smartindent smarttab noexpandtab
 set nowrap
 
 " ui

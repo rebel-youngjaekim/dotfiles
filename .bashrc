@@ -28,7 +28,13 @@ alias l='ls -CF'
 export TERM=xterm-256color
 
 alias t32='/tools/t32/bin/pc_linux64/t32marm'
+alias t32ls='pgrep -a -x t32marm'
+alias t32-cli='"$HOME/t32_config/t32-cli"'
+alias t32-kill-all='pkill -TERM -u "$(id -u)" -x "t32m.*"'
+
 alias hard-reset='echo 1 | sudo tee /sys/class/rebellions/rsd0/hard_reset'
 alias soft-reset='echo 1 | sudo tee /sys/class/rebellions/rbln0/soft_reset'
 alias remove='for dev in $(lspci -nn | grep "1eff" | awk "{print \$1}"); do sudo sh -c "echo 1 > /sys/bus/pci/devices/0000:$dev/remove"; done'
 alias rescan='sudo sh -c "echo 1 | tee -a /sys/bus/pci/rescan"'
+
+alias dotfiles='git --git-dir=$HOME/.dotfiles --work-tree=$HOME'

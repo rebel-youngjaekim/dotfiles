@@ -27,3 +27,5 @@ export TERM=xterm-256color
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 export PATH="$HOME/.local/bin:$PATH"
+
+[ ! -x /opt/yjkim/poetry/bin/poetry ] || export PATH="/opt/yjkim/poetry/bin:$PATH"
